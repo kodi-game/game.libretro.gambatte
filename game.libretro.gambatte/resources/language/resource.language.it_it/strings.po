@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: game.libretro.gambatte\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-07 11:07+0000\n"
-"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 12:39+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-gambatte/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
@@ -35,19 +35,19 @@ msgstr "Colorazione GB"
 
 msgctxt "#30002"
 msgid "Internal Palette"
-msgstr "Tavolozza Interna"
+msgstr "Tavolozza interna"
 
 msgctxt "#30003"
 msgid "> TWB64 - Pack 1 Palette"
-msgstr "> TWB64 - Pacco 1 Palette"
+msgstr "> TWB64 - Pacco 1 palette"
 
 msgctxt "#30004"
 msgid "> TWB64 - Pack 2 Palette"
-msgstr "> TWB64 - Confezione 2 Palette"
+msgstr "> TWB64 - Confezione 2 palette"
 
 msgctxt "#30005"
 msgid "> PixelShift - Pack 1 Palette"
-msgstr "> PixelShift - Pacchetto 1 Tavolozza"
+msgstr "> PixelShift - Pacchetto 1 tavolozza"
 
 msgctxt "#30006"
 msgid "Color Correction"
@@ -55,19 +55,19 @@ msgstr "Correzione colore"
 
 msgctxt "#30007"
 msgid "Color Correction Mode"
-msgstr "Modalità Correzione Colore"
+msgstr "Modalità correzione colore"
 
 msgctxt "#30008"
 msgid "Color Correction - Frontlight Position"
-msgstr "Correzione Colore - Posizione Frontlight"
+msgstr "Correzione colore - Posizione Frontlight"
 
 msgctxt "#30009"
 msgid "Dark Filter Level (%)"
-msgstr "Livello Filtro Scuro (%)"
+msgstr "Livello filtro scuro (%)"
 
 msgctxt "#30010"
 msgid "Interframe Blending"
-msgstr "Combinazione Interframe"
+msgstr "Fusione tra fotogrammi"
 
 msgctxt "#30011"
 msgid "Audio Resampler"
@@ -75,19 +75,19 @@ msgstr "Ridiscretizzatore audio"
 
 msgctxt "#30012"
 msgid "Emulated Hardware (Restart Required)"
-msgstr "Hardware Emulato (Riavvio Richiesto)"
+msgstr "Hardware emulato (riavvio richiesto)"
 
 msgctxt "#30013"
 msgid "Use Official Bootloader (Restart Required)"
-msgstr "Usa Bootloader Ufficiale (Riavvio Richiesto)"
+msgstr "Usa Bootloader ufficiale (riavvio richiesto)"
 
 msgctxt "#30014"
 msgid "Allow Opposing Directions"
-msgstr "Permetti Direzioni Opposte"
+msgstr "Consenti direzioni opposte"
 
 msgctxt "#30015"
 msgid "Turbo Button Period"
-msgstr "Periodo Pulsante Turbo"
+msgstr "Periodo del pulsante turbo"
 
 msgctxt "#30016"
 msgid "Controller Rumble Strength"
@@ -95,27 +95,27 @@ msgstr "Forza di vibrazione del controller"
 
 msgctxt "#30031"
 msgid "> TWB64 - Pack 3 Palette"
-msgstr "> TWB64 - Pacco Palette 3"
+msgstr "> TWB64 - Pacco palette 3"
 
 msgctxt "#30032"
 msgid "Enables colorization of Game Boy games. 'Auto' selects the 'best' (most colorful/appropriate) palette. 'GBC' selects game-specific Game Boy Color palette if defined, otherwise 'GBC - Dark Green'. 'SGB' selects game-specific Super Game Boy palette if defined, otherwise 'SGB - 1A'. 'Internal' uses 'Internal Palette' core option. 'Custom' loads user-created palette from system directory."
-msgstr "Abilita la colorazione dei giochi di Game Boy. 'Auto' seleziona la tavolozza 'migliore' (più colorata/appropriata). 'GBC' seleziona la tavolozza Game-specific Game Boy Color se definita, altrimenti 'GBC - Dark Green'. 'SGB' seleziona la tavolozza Super Game Boy specifica il gioco se definita, altrimenti 'SGB - 1A'. 'Internal' utilizza l'opzione core 'Tavolozza interna'. 'Personalizza' carica la tavolozza creata dall'utente dalla directory di sistema."
+msgstr "Abilita la colorazione dei giochi di Game Boy. 'Auto' seleziona la tavolozza 'migliore' (più colorata/appropriata). 'GBC' seleziona la tavolozza game-specific Game Boy Color se definita, altrimenti 'GBC - Dark Green'. 'SGB' seleziona la tavolozza Super Game Boy specifica il gioco se definita, altrimenti 'SGB - 1A'. 'Interno' utilizza l'opzione core 'Tavolozza interna'. 'Personalizza' carica la tavolozza creata dall'utente dalla directory di sistema."
 
 msgctxt "#30033"
 msgid "Auto"
-msgstr ""
+msgstr "Auto"
 
 msgctxt "#30034"
 msgid "GBC"
-msgstr ""
+msgstr "GBC"
 
 msgctxt "#30035"
 msgid "SGB"
-msgstr ""
+msgstr "SGB"
 
 msgctxt "#30036"
 msgid "Internal"
-msgstr "Interno"
+msgstr "Interna"
 
 msgctxt "#30037"
 msgid "Custom"
@@ -123,7 +123,7 @@ msgstr "Personalizzato"
 
 msgctxt "#30038"
 msgid "Selects palette used for colorizing Game Boy games when 'GB Colorization' is set to 'Internal', or when 'GB Colorization' is set to 'Auto' and game has no pre-defined SGB/GBC palette. 'GB' palettes mimic the display of original Game Boy hardware. 'GBC' palettes are identical to the built-in presets of the Game Boy Color. 'SGB' palettes are identical to the built-in presets of the Super Game Boy."
-msgstr "Seleziona la tavolozza usata per colorare i giochi di Game Boy quando 'Colorazione GGB' è impostata su 'Internal', o quando la colorazione 'GB ' è impostata su 'Auto' e il gioco non ha una tavolozza SGB/GBC predefinita. Le tavolozze 'GB' imitano la visualizzazione dell'hardware originale Game Boy. Le tavolozze 'GBC' sono identiche alle preimpostazioni integrate del Game Boy Color. Le tavolozze 'SGB' sono identiche alle preimpostazioni integrate del Super Game Boy."
+msgstr "Seleziona la tavolozza usata per colorare i giochi di Game Boy quando 'Colorazione GB' è impostata su 'Interno', o quando 'Colorazione GB' è impostata su 'Auto' e il gioco non ha una tavolozza SGB/GBC predefinita. Le tavolozze 'GB' imitano la visualizzazione dell'hardware originale Game Boy. Le tavolozze 'GBC' sono identiche alle preimpostazioni integrate del Game Boy Color. Le tavolozze 'SGB' sono identiche alle preimpostazioni integrate del Super Game Boy."
 
 msgctxt "#30039"
 msgid "Selects internal colorization palette when 'Internal Palette' is set to 'TWB64 - Pack 1'."
@@ -143,7 +143,7 @@ msgstr "Seleziona la tavolozza di colorazione interna quando 'Tavolozza interna'
 
 msgctxt "#30043"
 msgid "Adjusts output colors to match the display of real Game Boy Color hardware. 'GBC Only' ensures that correction will only be applied when playing Game Boy Color games, or when using a Game Boy Color palette to colorize a Game Boy game. 'Always' applies color correction to all content, and will produce unexpected/suboptimal results when using 'GB' or 'SGB' internal color palettes."
-msgstr "Regola i colori di uscita per abbinare la visualizzazione dell'hardware reale Game Boy Color. 'GBC Only' assicura che la correzione venga applicata solo quando si gioca ai giochi di Game Boy Color, o quando si utilizza una tavolozza di colori Game Boy per colorare un gioco Game Boy. 'Sempre' applica la correzione del colore a tutti i contenuti, e produrrà risultati inattesi/subottimali quando si usano le tavolozze di colori interne 'GB' o 'SGB'."
+msgstr "Regola i colori di uscita per abbinare la visualizzazione dell'hardware reale Game Boy Color. 'Solo GBC' assicura che la correzione venga applicata solo quando si gioca ai giochi di Game Boy Color, o quando si utilizza una tavolozza di colori Game Boy per colorare un gioco Game Boy. 'Sempre' applica la correzione del colore a tutti i contenuti, e produrrà risultati inattesi/subottimali quando si usano le tavolozze di colori interne 'GB' o 'SGB'."
 
 msgctxt "#30044"
 msgid "GBC Only"
@@ -155,11 +155,11 @@ msgstr "Sempre"
 
 msgctxt "#30046"
 msgid "Specifies method used when performing color correction. 'Accurate' produces output almost indistinguishable from a real Game Boy Color LCD panel. 'Fast' merely darkens colors and reduces saturation, and may be used on low-end hardware if the 'Accurate' method is too slow."
-msgstr "Specifica il metodo utilizzato per eseguire la correzione del colore. 'Accurate' produce output quasi indistinguibile da un vero e proprio pannello LCD Game Boy Color. 'Fast' scurisce semplicemente i colori e riduce la saturazione, e può essere utilizzato su hardware di fascia bassa se il metodo 'Accurato' è troppo lento."
+msgstr "Specifica il metodo utilizzato per eseguire la correzione del colore. 'Accurato' produce output quasi indistinguibile da un vero e proprio pannello LCD Game Boy Color. 'Veloce' scurisce semplicemente i colori e riduce la saturazione, e può essere utilizzato su hardware di fascia bassa se il metodo 'Accurato' è troppo lento."
 
 msgctxt "#30047"
 msgid "Accurate"
-msgstr "Preciso"
+msgstr "Accurato"
 
 msgctxt "#30048"
 msgid "Fast"
@@ -167,7 +167,7 @@ msgstr "Veloce"
 
 msgctxt "#30049"
 msgid "Simulates the physical response of the Game Boy Color LCD panel when illuminated from different angles. 'Central' represents standard color reproduction. 'Above Screen' increases brightness. 'Below Screen' reduces brightness. This setting only applies when 'Color Correction Mode' is set to 'Accurate'."
-msgstr "Simula la risposta fisica del pannello LCD Game Boy Color quando illuminato da diverse angolazioni. 'Centrale' rappresenta la riproduzione standard del colore. 'Sopra lo schermo' aumenta la luminosità. 'Sotto lo schermo' riduce la luminosità. Questa impostazione si applica solo quando la 'Modalità Correzione del colore' è impostata su 'Accurata'."
+msgstr "Simula la risposta fisica del pannello LCD Game Boy Color quando illuminato da diverse angolazioni. 'Centrale' rappresenta la riproduzione standard del colore. 'Sopra lo schermo' aumenta la luminosità. 'Sotto lo schermo' riduce la luminosità. Questa impostazione si applica solo quando la 'Modalità correzione colore' è impostata su 'Accurato'."
 
 msgctxt "#30050"
 msgid "Central"
@@ -175,11 +175,11 @@ msgstr "Centrale"
 
 msgctxt "#30051"
 msgid "Above Screen"
-msgstr "Sopra Lo Schermo"
+msgstr "Sopra lo schermo"
 
 msgctxt "#30052"
 msgid "Below Screen"
-msgstr "Sotto Lo Schermo"
+msgstr "Sotto lo schermo"
 
 msgctxt "#30053"
 msgid "Enable luminosity-based brightness reduction. May be used to avoid glare/eye strain when playing games with white backgrounds, which are intended for display on a non-backlit Game Boy Color and can therefore appear uncomfortably bright when viewed on a modern backlit screen."
@@ -187,7 +187,7 @@ msgstr "Abilita la riduzione della luminosità basata sulla luminosità. Può es
 
 msgctxt "#30054"
 msgid "Simulates LCD ghosting effects. 'Simple' performs a 50:50 mix of the current and previous frames. 'LCD Ghosting' mimics natural LCD response times by combining multiple buffered frames. 'Simple' blending is required when playing games that rely on LCD ghosting for transparency effects (Wave Race, Ballistic, Chikyuu Kaihou Gun ZAS...)."
-msgstr "Simula gli effetti fantasma LCD. 'Semplice' esegue un mix di 50:50 dei fotogrammi attuali e precedenti. 'LCD Ghosting' imita i tempi naturali di risposta LCD combinando più frame tamponati. 'Semplice' miscelazione è necessaria quando si gioca a giochi che si basano su fantasma LCD per gli effetti di trasparenza (Wave Race, Ballistico, Chikyuu Kaihou Gun ZAS...)."
+msgstr "Simula gli effetti fantasma LCD. 'Semplice' esegue un mix di 50:50 dei fotogrammi attuali e precedenti. 'Ghosting LCD' imita i tempi naturali di risposta LCD combinando più frame tamponati. 'Semplice' miscelazione è necessaria quando si gioca a giochi che si basano su fantasma LCD per gli effetti di trasparenza (Wave Race, Ballistico, Chikyuu Kaihou Gun ZAS...)."
 
 msgctxt "#30055"
 msgid "Simple"
@@ -203,15 +203,15 @@ msgstr "Ghosting LCD (veloce)"
 
 msgctxt "#30058"
 msgid "Specify which algorithm to use when resampling generated audio (the Game Boy audio rate is limited only by its CPU write speed, such that 'native' frequencies are impractical on modern sound devices and must be downsampled). 'Sinc' produces the highest quality. 'Cosine' improves performance on low-end hardware."
-msgstr "Specifica quale algoritmo usare quando si ricampiona l'audio generato (la velocità di Game Boy è limitata solo dalla velocità di scrittura della CPU, in modo che le frequenze 'native' non siano pratiche sui moderni dispositivi sonori e debbano essere sottoposte a campionamento). 'Sinc' produce la massima qualità. 'Cosine' migliora le prestazioni su hardware di fascia bassa."
+msgstr "Specifica quale algoritmo usare quando si ricampiona l'audio generato (la velocità di Game Boy è limitata solo dalla velocità di scrittura della CPU, in modo che le frequenze 'native' non siano pratiche sui moderni dispositivi sonori e debbano essere sottoposte a campionamento). 'Sinc' produce la massima qualità. 'Coseno' migliora le prestazioni su hardware di fascia bassa."
 
 msgctxt "#30059"
 msgid "Sinc"
-msgstr ""
+msgstr "Sinc"
 
 msgctxt "#30060"
 msgid "Cosine"
-msgstr ""
+msgstr "Coseno"
 
 msgctxt "#30061"
 msgid "Specify which type of hardware to emulate. 'Auto' is recommended. Selecting 'GBA' unlocks extra features in certain 'GBA Enhanced' Game Boy Color games (Shantae, Wendy - Every Witch Way, Legend of Zelda: Oracle of Seasons/Ages...)."
@@ -235,7 +235,7 @@ msgstr "Abilita effetti di feedback tattili per i giochi supportati (Pokemon Pin
 
 msgctxt "#30066"
 msgid "Show Game Link Settings"
-msgstr "Mostra Impostazioni del Game Link"
+msgstr "Mostra impostazioni del Game Link"
 
 msgctxt "#30067"
 msgid "Enable configuration of networked Game Link (multiplayer) options. NOTE: Quick Menu may need to be toggled for this setting to take effect."
@@ -243,7 +243,7 @@ msgstr "Abilita la configurazione delle opzioni di collegamento di gioco in rete
 
 msgctxt "#30068"
 msgid "Game Link"
-msgstr ""
+msgstr "Game Link"
 
 msgctxt "#30069"
 msgid "Change networked Game Link (multiplayer) settings."
@@ -307,15 +307,15 @@ msgstr "12a cifra di indirizzo IP del server di rete di Game Link remoto. Usato 
 
 msgctxt "#30084"
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 msgctxt "#30085"
 msgid "GBA"
-msgstr ""
+msgstr "GBA"
 
 msgctxt "#30086"
 msgid "Link Mode"
-msgstr "Modalità Collegamento"
+msgstr "Modalità collegamento"
 
 msgctxt "#30087"
 msgid "Port"
@@ -327,47 +327,47 @@ msgstr "Indirizzo server Pt. 01: x__.___.___.___"
 
 msgctxt "#30089"
 msgid "Server Address Pt. 02: _x_.___.___.___"
-msgstr "Indirizzo Server Pt. 02: _x_.___.___.___"
+msgstr "Indirizzo server Pt. 02: _x_.___.___.___"
 
 msgctxt "#30090"
 msgid "Server Address Pt. 03: __x.___.___.___"
-msgstr "Indirizzo Del Server Pt. 03: __x.___.___.___"
+msgstr "Indirizzo del server Pt. 03: __x.___.___.___"
 
 msgctxt "#30091"
 msgid "Server Address Pt. 04: ___.x__.___.___"
-msgstr "Indirizzo Server Pt. 04: ___.x__.___.___"
+msgstr "Indirizzo server Pt. 04: ___.x__.___.___"
 
 msgctxt "#30092"
 msgid "Server Address Pt. 05: ___._x_.___.___"
-msgstr "Indirizzo Del Server Pt. 05: ___._x_.___.___"
+msgstr "Indirizzo del server Pt. 05: ___._x_.___.___"
 
 msgctxt "#30093"
 msgid "Server Address Pt. 06: ___.__x.___.___"
-msgstr "Indirizzo Del Server Pt. 06: ___.__x.___.___"
+msgstr "Indirizzo del server Pt. 06: ___.__x.___.___"
 
 msgctxt "#30094"
 msgid "Server Address Pt. 07: ___.___.x__.___"
-msgstr "Indirizzo Server Pt. 07: ___.___.x__.___"
+msgstr "Indirizzo server Pt. 07: ___.___.x__.___"
 
 msgctxt "#30095"
 msgid "Server Address Pt. 08: ___.___._x_.___"
-msgstr "Indirizzo Del Server 08: ___.___._x_.___"
+msgstr "Indirizzo del server 08: ___.___._x_.___"
 
 msgctxt "#30096"
 msgid "Server Address Pt. 09: ___.___.__x.___"
-msgstr "Indirizzo Del Server 09: ___.___.___x.___"
+msgstr "Indirizzo del server 09: ___.___.___x.___"
 
 msgctxt "#30097"
 msgid "Server Address Pt. 10: ___.___.___.x__"
-msgstr "Indirizzo Del Server Pt. 10: ___.___.___._x__"
+msgstr "Indirizzo del server Pt. 10: ___.___.___._x__"
 
 msgctxt "#30098"
 msgid "Server Address Pt. 11: ___.___.___._x_"
-msgstr "Indirizzo Del Server Pt. 11: ___.___.___._x_"
+msgstr "Indirizzo del server Pt. 11: ___.___.___._x_"
 
 msgctxt "#30099"
 msgid "Server Address Pt. 12: ___.___.___.__x"
-msgstr "Indirizzo Del Server Pt. 12: ___.___.___.__x"
+msgstr "Indirizzo del server Pt. 12: ___.___.___.__x"
 
 #~ msgctxt "#30017"
 #~ msgid "Game Link Mode"

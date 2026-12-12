@@ -1,1 +1,1 @@
-gambatte https://github.com/libretro/gambatte-libretro/archive/77f2567d718b8973d02caa2daa8dce4953faf811.tar.gz
+gambatte https://github.com/libretro/gambatte-libretro/archive/b14881d382d251c75dcf465ccc9e0f1e1bb39ca9.tar.gz

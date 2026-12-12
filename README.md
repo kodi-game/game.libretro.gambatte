@@ -6,7 +6,7 @@ Gambatte is an accuracy-focused, open-source, cross-platform Game Boy Color emul
 
 ### License
 
-GPLv2
+GPL-2.0-only
 
 ### Icon
 

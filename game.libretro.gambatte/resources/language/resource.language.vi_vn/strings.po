@@ -99,7 +99,7 @@ msgstr ""
 
 msgctxt "#30032"
 msgid "Enables colorization of Game Boy games. 'Auto' selects the 'best' (most colorful/appropriate) palette. 'GBC' selects game-specific Game Boy Color palette if defined, otherwise 'GBC - Dark Green'. 'SGB' selects game-specific Super Game Boy palette if defined, otherwise 'SGB - 1A'. 'Internal' uses 'Internal Palette' core option. 'Custom' loads user-created palette from system directory."
-msgstr "Bật màu cho các game Game Boy. 'Tự động' chọn bảng màu 'phù hợp nhất' (nhiều màu hoặc phù hợp nhất). 'GBC' chọn bảng màu Game Boy Color riêng của từng game nếu có, nếu không sẽ dùng 'GBC - Xanh lá đậm'. 'SGB' chọn bảng màu Super Game Boy riêng của từng game nếu có, nếu không sẽ dùng 'SGB - 1A'. 'Nội bộ' sử dụng tùy chọn lõi 'Bảng màu nội bộ'. 'Tùy chỉnh' tải bảng màu do người dùng tạo từ thư mục hệ thống."
+msgstr "Bật màu cho các game Game Boy. 'Tự động' chọn bảng màu 'phù hợp nhất' (nhiều màu hoặc phù hợp nhất). 'GBC' chọn bảng màu Game Boy Color riêng của từng game nếu có, nếu không sẽ dùng 'GBC - Xanh lá đậm'. 'SGB' chọn bảng màu Super Game Boy riêng của từng game nếu có, nếu không sẽ dùng 'SGB - 1A'. 'Nội bộ' sử dụng tùy chọn trình giả lập 'Bảng màu nội bộ'. 'Tùy chỉnh' tải bảng màu do người dùng tạo từ thư mục hệ thống."
 
 msgctxt "#30033"
 msgid "Auto"

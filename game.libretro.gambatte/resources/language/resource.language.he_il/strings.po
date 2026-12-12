@@ -71,7 +71,7 @@ msgstr ""
 
 msgctxt "#30011"
 msgid "Audio Resampler"
-msgstr ""
+msgstr "דוגם מחדש לשמע"
 
 msgctxt "#30012"
 msgid "Emulated Hardware (Restart Required)"
@@ -103,7 +103,7 @@ msgstr ""
 
 msgctxt "#30033"
 msgid "Auto"
-msgstr ""
+msgstr "אוטומטי"
 
 msgctxt "#30034"
 msgid "GBC"
@@ -119,7 +119,7 @@ msgstr ""
 
 msgctxt "#30037"
 msgid "Custom"
-msgstr ""
+msgstr "מותאם אישית"
 
 msgctxt "#30038"
 msgid "Selects palette used for colorizing Game Boy games when 'GB Colorization' is set to 'Internal', or when 'GB Colorization' is set to 'Auto' and game has no pre-defined SGB/GBC palette. 'GB' palettes mimic the display of original Game Boy hardware. 'GBC' palettes are identical to the built-in presets of the Game Boy Color. 'SGB' palettes are identical to the built-in presets of the Super Game Boy."
@@ -151,7 +151,7 @@ msgstr ""
 
 msgctxt "#30045"
 msgid "Always"
-msgstr ""
+msgstr "תמיד"
 
 msgctxt "#30046"
 msgid "Specifies method used when performing color correction. 'Accurate' produces output almost indistinguishable from a real Game Boy Color LCD panel. 'Fast' merely darkens colors and reduces saturation, and may be used on low-end hardware if the 'Accurate' method is too slow."
@@ -163,7 +163,7 @@ msgstr ""
 
 msgctxt "#30048"
 msgid "Fast"
-msgstr ""
+msgstr "מהיר"
 
 msgctxt "#30049"
 msgid "Simulates the physical response of the Game Boy Color LCD panel when illuminated from different angles. 'Central' represents standard color reproduction. 'Above Screen' increases brightness. 'Below Screen' reduces brightness. This setting only applies when 'Color Correction Mode' is set to 'Accurate'."
@@ -319,7 +319,7 @@ msgstr ""
 
 msgctxt "#30087"
 msgid "Port"
-msgstr ""
+msgstr "יציאה"
 
 msgctxt "#30088"
 msgid "Server Address Pt. 01: x__.___.___.___"
@@ -368,3 +368,59 @@ msgstr ""
 msgctxt "#30099"
 msgid "Server Address Pt. 12: ___.___.___.__x"
 msgstr ""
+
+#~ msgctxt "#30017"
+#~ msgid "Game Link Mode"
+#~ msgstr ""
+
+#~ msgctxt "#30018"
+#~ msgid "Network Link Port"
+#~ msgstr ""
+
+#~ msgctxt "#30019"
+#~ msgid "Network Link Server Address Pt. 01: x__.___.___.___"
+#~ msgstr ""
+
+#~ msgctxt "#30020"
+#~ msgid "Network Link Server Address Pt. 02: _x_.___.___.___"
+#~ msgstr ""
+
+#~ msgctxt "#30021"
+#~ msgid "Network Link Server Address Pt. 03: __x.___.___.___"
+#~ msgstr ""
+
+#~ msgctxt "#30022"
+#~ msgid "Network Link Server Address Pt. 04: ___.x__.___.___"
+#~ msgstr ""
+
+#~ msgctxt "#30023"
+#~ msgid "Network Link Server Address Pt. 05: ___._x_.___.___"
+#~ msgstr ""
+
+#~ msgctxt "#30024"
+#~ msgid "Network Link Server Address Pt. 06: ___.__x.___.___"
+#~ msgstr ""
+
+#~ msgctxt "#30025"
+#~ msgid "Network Link Server Address Pt. 07: ___.___.x__.___"
+#~ msgstr ""
+
+#~ msgctxt "#30026"
+#~ msgid "Network Link Server Address Pt. 08: ___.___._x_.___"
+#~ msgstr ""
+
+#~ msgctxt "#30027"
+#~ msgid "Network Link Server Address Pt. 09: ___.___.__x.___"
+#~ msgstr ""
+
+#~ msgctxt "#30028"
+#~ msgid "Network Link Server Address Pt. 10: ___.___.___.x__"
+#~ msgstr ""
+
+#~ msgctxt "#30029"
+#~ msgid "Network Link Server Address Pt. 11: ___.___.___._x_"
+#~ msgstr ""
+
+#~ msgctxt "#30030"
+#~ msgid "Network Link Server Address Pt. 12: ___.___.___.__x"
+#~ msgstr ""

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.gambatte\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-18 18:02+0000\n"
+"PO-Revision-Date: 2026-12-18 18:14+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-gambatte/es_es/>\n"
 "Language: es_es\n"
@@ -35,71 +35,71 @@ msgstr "Coloración de GB"
 
 msgctxt "#30002"
 msgid "Internal Palette"
-msgstr "Paleta interna"
+msgstr "Paleta Interna"
 
 msgctxt "#30003"
 msgid "> TWB64 - Pack 1 Palette"
-msgstr "> Paquete de paletas 1 de TWB64"
+msgstr "> Paquete de Paletas 1 de TWB64"
 
 msgctxt "#30004"
 msgid "> TWB64 - Pack 2 Palette"
-msgstr "> Paquete de paletas 2 de TWB64"
+msgstr "> Paquete de Paletas 2 de TWB64"
 
 msgctxt "#30005"
 msgid "> PixelShift - Pack 1 Palette"
-msgstr "> Paquete de paletas 1 de PixelShift"
+msgstr "> Paquete de Paletas 1 de PixelShift"
 
 msgctxt "#30006"
 msgid "Color Correction"
-msgstr "Corrección del Color"
+msgstr "Corrección de Color"
 
 msgctxt "#30007"
 msgid "Color Correction Mode"
-msgstr "Modo de corrección de color"
+msgstr "Modo de Corrección de Color"
 
 msgctxt "#30008"
 msgid "Color Correction - Frontlight Position"
-msgstr "Corrección de color - Posición de la luz frontal"
+msgstr "Corrección de Color - Posición de la Luz Frontal"
 
 msgctxt "#30009"
 msgid "Dark Filter Level (%)"
-msgstr "Nivel del filtro de oscuridad (%)"
+msgstr "Nivel del Filtro de Oscuridad (%)"
 
 msgctxt "#30010"
 msgid "Interframe Blending"
-msgstr "Fusión entre fotogramas"
+msgstr "Fusión entre Fotogramas"
 
 msgctxt "#30011"
 msgid "Audio Resampler"
-msgstr "Remuestreo de audio"
+msgstr "Remuestreo de Audio"
 
 msgctxt "#30012"
 msgid "Emulated Hardware (Restart Required)"
-msgstr "Hardware emulado (es necesario reiniciar)"
+msgstr "Hardware Emulado (Requiere Reiniciar)"
 
 msgctxt "#30013"
 msgid "Use Official Bootloader (Restart Required)"
-msgstr "Utilizar cargador de arranque oficial (es necesario reiniciar)"
+msgstr "Utilizar Cargador de Arranque Oficial (Requiere Reiniciar)"
 
 msgctxt "#30014"
 msgid "Allow Opposing Directions"
-msgstr "Permitir direcciones opuestas"
+msgstr "Permitir Direcciones Opuestas"
 
 msgctxt "#30015"
 msgid "Turbo Button Period"
-msgstr "Duración del botón Turbo"
+msgstr "Duración del Botón Turbo"
 
 msgctxt "#30016"
 msgid "Controller Rumble Strength"
-msgstr "Fuerza de la vibración del mando"
+msgstr "Fuerza de la Vibración del Mando"
 
 msgctxt "#30031"
 msgid "> TWB64 - Pack 3 Palette"
-msgstr "> Paquete de paletas 3 de TWB64"
+msgstr "> Paquete de Paletas 3 de TWB64"
 
 msgctxt "#30032"
 msgid "Enables colorization of Game Boy games. 'Auto' selects the 'best' (most colorful/appropriate) palette. 'GBC' selects game-specific Game Boy Color palette if defined, otherwise 'GBC - Dark Green'. 'SGB' selects game-specific Super Game Boy palette if defined, otherwise 'SGB - 1A'. 'Internal' uses 'Internal Palette' core option. 'Custom' loads user-created palette from system directory."
-msgstr "Permite colorear los juegos para Game Boy. Selección automática selecciona la paleta más colorida o adecuada. GBC selecciona la paleta diseñada para Game Boy Color si existe, de lo contrario utilizará GBC verde oscuro. SGB selecciona la paleta diseñada para Super Game Boy si existe, de lo contrario utilizará SGB 1A. Interna usará la opción Paleta interna del núcleo. Personalizar carga una paleta personalizada del directorio del sistema."
+msgstr "Permite colorear los juegos de Game Boy. 'Automático' selecciona la 'mejor' paleta (la más colorida/adecuada). 'GBC' selecciona la paleta de Game Boy Color específica del juego si está definida; si no, 'GBC - Dark Green'. 'SGB' selecciona la paleta de Super Game Boy específica del juego si está definida; si no, 'SGB - 1A'. 'Interna' usa la opción del núcleo 'Paleta Interna'. 'Personalizado' carga una paleta creada por el usuario desde el directorio de sistema."
 
 msgctxt "#30033"
 msgid "Auto"
@@ -107,11 +107,11 @@ msgstr "Automático"
 
 msgctxt "#30034"
 msgid "GBC"
-msgstr ""
+msgstr "GBC"
 
 msgctxt "#30035"
 msgid "SGB"
-msgstr ""
+msgstr "SGB"
 
 msgctxt "#30036"
 msgid "Internal"
@@ -123,27 +123,27 @@ msgstr "Personalizado"
 
 msgctxt "#30038"
 msgid "Selects palette used for colorizing Game Boy games when 'GB Colorization' is set to 'Internal', or when 'GB Colorization' is set to 'Auto' and game has no pre-defined SGB/GBC palette. 'GB' palettes mimic the display of original Game Boy hardware. 'GBC' palettes are identical to the built-in presets of the Game Boy Color. 'SGB' palettes are identical to the built-in presets of the Super Game Boy."
-msgstr "Selecciona la paleta con la que colorear los juegos para Game Boy cuando la opción Coloración de GB esté configurada como interna o cuando esté configurada como automática, pero el juego no tenga una paleta predefinida para SGB o GBC. Las paletas GB simulan la pantalla del hardware original de Game Boy. Las paletas GBC son idénticas a las preconfiguradas en una Game Boy Color. Las paletas SGB son idénticas a las preconfiguradas en el Super Game Boy."
+msgstr "Selecciona la paleta usada para colorear los juegos de Game Boy cuando 'Coloración de GB' está en 'Interna', o cuando 'Coloración de GB' está en 'Automático' y el juego no tiene una paleta SGB/GBC predefinida. Las paletas 'GB' imitan la pantalla del hardware original de Game Boy. Las paletas 'GBC' son idénticas a los preajustes integrados de la Game Boy Color. Las paletas 'SGB' son idénticas a los preajustes integrados del Super Game Boy."
 
 msgctxt "#30039"
 msgid "Selects internal colorization palette when 'Internal Palette' is set to 'TWB64 - Pack 1'."
-msgstr "Selecciona la paleta de coloración interna que se utilizará cuando se haya seleccionado el paquete 1 de TWB64 como paleta interna."
+msgstr "Selecciona la paleta de coloración interna cuando 'Paleta Interna' está en 'TWB64 - Pack 1'."
 
 msgctxt "#30040"
 msgid "Selects internal colorization palette when 'Internal Palette' is set to 'TWB64 - Pack 2'."
-msgstr "Selecciona la paleta de coloración interna que se utilizará cuando se haya seleccionado el paquete 2 de TWB64 como paleta interna."
+msgstr "Selecciona la paleta de coloración interna cuando 'Paleta Interna' está en 'TWB64 - Pack 2'."
 
 msgctxt "#30041"
 msgid "Selects internal colorization palette when 'Internal Palette' is set to 'TWB64 - Pack 3'."
-msgstr "Selecciona la paleta de coloración interna que se utilizará cuando se haya seleccionado el paquete 3 de TWB64 como paleta interna."
+msgstr "Selecciona la paleta de coloración interna cuando 'Paleta Interna' está en 'TWB64 - Pack 3'."
 
 msgctxt "#30042"
 msgid "Selects internal colorization palette when 'Internal Palette' is set to 'PixelShift - Pack 1'."
-msgstr "Selecciona la paleta de coloración interna que se utilizará cuando se haya seleccionado el paquete 1 de PixelShift como paleta interna."
+msgstr "Selecciona la paleta de coloración interna cuando 'Paleta Interna' está en 'PixelShift - Pack 1'."
 
 msgctxt "#30043"
 msgid "Adjusts output colors to match the display of real Game Boy Color hardware. 'GBC Only' ensures that correction will only be applied when playing Game Boy Color games, or when using a Game Boy Color palette to colorize a Game Boy game. 'Always' applies color correction to all content, and will produce unexpected/suboptimal results when using 'GB' or 'SGB' internal color palettes."
-msgstr "Ajusta los colores de la salida de vídeo para que se asemejen a los del hardware real de una Game Boy Color. Solo para GBC hace que solo se aplique la corrección al ejecutar juegos de Game Boy Color o al utilizar una paleta de Game Boy Color para colorear un juego de Game Boy. Siempre aplicará la corrección de color a todos los contenidos, produciendo resultados inesperados o deficientes al utilizar las paletas internas de GB o SGB."
+msgstr "Ajusta los colores de salida para que coincidan con la pantalla del hardware real de Game Boy Color. 'Solo para GBC' hace que la corrección solo se aplique al jugar a juegos de Game Boy Color o al usar una paleta de Game Boy Color para colorear un juego de Game Boy. 'Siempre' aplica la corrección de color a todo el contenido y producirá resultados inesperados/deficientes al usar las paletas de colores internas 'GB' o 'SGB'."
 
 msgctxt "#30044"
 msgid "GBC Only"
@@ -155,7 +155,7 @@ msgstr "Siempre"
 
 msgctxt "#30046"
 msgid "Specifies method used when performing color correction. 'Accurate' produces output almost indistinguishable from a real Game Boy Color LCD panel. 'Fast' merely darkens colors and reduces saturation, and may be used on low-end hardware if the 'Accurate' method is too slow."
-msgstr "Especifica el método que se utilizará para corregir el color. Preciso producirá una imagen casi indistinguible de la pantalla LCD de una Game Boy Color real. Rápido se limitará a oscurecer los colores y a reducir la saturación. La opción Rápido puede utilizarse en hardwares de gama baja si la opción Preciso es demasiado lenta."
+msgstr "Especifica el método usado para la corrección de color. 'Preciso' produce una imagen casi indistinguible de la pantalla LCD de una Game Boy Color real. 'Rápido' solo oscurece los colores y reduce la saturación, y puede usarse en hardware de gama baja si el método 'Preciso' es demasiado lento."
 
 msgctxt "#30047"
 msgid "Accurate"
@@ -163,11 +163,11 @@ msgstr "Preciso"
 
 msgctxt "#30048"
 msgid "Fast"
-msgstr "Rápida"
+msgstr "Rápido"
 
 msgctxt "#30049"
 msgid "Simulates the physical response of the Game Boy Color LCD panel when illuminated from different angles. 'Central' represents standard color reproduction. 'Above Screen' increases brightness. 'Below Screen' reduces brightness. This setting only applies when 'Color Correction Mode' is set to 'Accurate'."
-msgstr "Simula la respuesta física del panel LCD de una Game Boy Color cuando es iluminado desde distintos ángulos. Centrada representa la reproducción de color estándar. Por encima de la pantalla aumenta su brillo y Por debajo de la pantalla lo disminuye. Este ajuste se aplicará únicamente cuando el modo de corrección de color esté configurado como Preciso."
+msgstr "Simula la respuesta física del panel LCD de la Game Boy Color cuando se ilumina desde distintos ángulos. 'Centrada' representa la reproducción de color estándar. 'Por Encima de la Pantalla' aumenta el brillo. 'Por Debajo de la Pantalla' lo reduce. Este ajuste solo se aplica cuando 'Modo de Corrección de Color' está en 'Preciso'."
 
 msgctxt "#30050"
 msgid "Central"
@@ -175,11 +175,11 @@ msgstr "Centrada"
 
 msgctxt "#30051"
 msgid "Above Screen"
-msgstr "Por encima de la pantalla"
+msgstr "Por Encima de la Pantalla"
 
 msgctxt "#30052"
 msgid "Below Screen"
-msgstr "Por debajo de la pantalla"
+msgstr "Por Debajo de la Pantalla"
 
 msgctxt "#30053"
 msgid "Enable luminosity-based brightness reduction. May be used to avoid glare/eye strain when playing games with white backgrounds, which are intended for display on a non-backlit Game Boy Color and can therefore appear uncomfortably bright when viewed on a modern backlit screen."
@@ -187,7 +187,7 @@ msgstr "Permite reducir el brillo mediante su luminosidad. Puede evitar los refl
 
 msgctxt "#30054"
 msgid "Simulates LCD ghosting effects. 'Simple' performs a 50:50 mix of the current and previous frames. 'LCD Ghosting' mimics natural LCD response times by combining multiple buffered frames. 'Simple' blending is required when playing games that rely on LCD ghosting for transparency effects (Wave Race, Ballistic, Chikyuu Kaihou Gun ZAS...)."
-msgstr "Simula el efecto de imagen fantasma (\"ghosting\") de la pantalla LCD. Sencilla mezcla la mitad de los fotogramas anterior y siguiente. Imagen fantasma de LCD simula los tiempos de respuesta naturales de una pantalla LCD combinando varios fotogramas almacenados en el búfer. La fusión Sencilla es necesaria para aquellos juegos que necesiten este efecto para mostrar efectos de transparencias (Wave Race, Ballistic, Chikyuu Kaihou Gun ZAS...)."
+msgstr "Simula los efectos de imagen fantasma de la pantalla LCD. 'Sencilla' mezcla al 50:50 el fotograma actual y el anterior. 'Imagen Fantasma de LCD' imita los tiempos de respuesta naturales de una pantalla LCD combinando varios fotogramas almacenados en el búfer. La fusión 'Sencilla' es necesaria en los juegos que dependen de la imagen fantasma de la LCD para crear efectos de transparencia (Wave Race, Ballistic, Chikyuu Kaihou Gun ZAS...)."
 
 msgctxt "#30055"
 msgid "Simple"
@@ -195,19 +195,19 @@ msgstr "Sencilla"
 
 msgctxt "#30056"
 msgid "LCD Ghosting (Accurate)"
-msgstr "Imagen fantasma (\"ghosting\") de LCD (preciso)"
+msgstr "Imagen Fantasma de LCD (Preciso)"
 
 msgctxt "#30057"
 msgid "LCD Ghosting (Fast)"
-msgstr "Imagen fantasma (\"ghosting\") de LCD (rápido)"
+msgstr "Imagen Fantasma de LCD (Rápido)"
 
 msgctxt "#30058"
 msgid "Specify which algorithm to use when resampling generated audio (the Game Boy audio rate is limited only by its CPU write speed, such that 'native' frequencies are impractical on modern sound devices and must be downsampled). 'Sinc' produces the highest quality. 'Cosine' improves performance on low-end hardware."
-msgstr "Especifica qué algoritmo se utilizará al remuestrear el audio generado (la frecuencia sonora de Game Boy solo está limitada por la velocidad de lectura de su CPU, por lo que esas frecuencias \"nativas\" no son prácticas en dispositivos modernos de sonido y deben ser submuestreadas). Seno produce la mejor calidad. Coseno mejora el rendimiento en sistemas de gama baja."
+msgstr "Especifica el algoritmo usado al remuestrear el audio generado (la frecuencia de audio de la Game Boy solo está limitada por la velocidad de escritura de su CPU, por lo que las frecuencias 'nativas' no son prácticas en los dispositivos de sonido modernos y deben submuestrearse). 'Sinc' ofrece la máxima calidad. 'Coseno' mejora el rendimiento en hardware de gama baja."
 
 msgctxt "#30059"
 msgid "Sinc"
-msgstr "Seno"
+msgstr "Sinc"
 
 msgctxt "#30060"
 msgid "Cosine"
@@ -215,7 +215,7 @@ msgstr "Coseno"
 
 msgctxt "#30061"
 msgid "Specify which type of hardware to emulate. 'Auto' is recommended. Selecting 'GBA' unlocks extra features in certain 'GBA Enhanced' Game Boy Color games (Shantae, Wendy - Every Witch Way, Legend of Zelda: Oracle of Seasons/Ages...)."
-msgstr "Especifica el tipo de hardware a emular. Se recomienda usar Selección automática. La opción GBA desbloquea ciertas características en aquellos juegos para Game Boy Color que tengan el modo GBA Enhanced (Shantae, Wendy - Every Witch Way, Legend of Zelda: Oracle of Seasons/Ages...)."
+msgstr "Especifica el tipo de hardware que se emula. Se recomienda 'Automático'. Seleccionar 'GBA' desbloquea funciones adicionales en ciertos juegos de Game Boy Color 'GBA Enhanced' (Shantae, Wendy - Every Witch Way, Legend of Zelda: Oracle of Seasons/Ages...)."
 
 msgctxt "#30062"
 msgid "Enable support for official Game Boy and Game Boy Color bootloaders, with corresponding start-up logo animations."
@@ -235,7 +235,7 @@ msgstr "Activa los efectos de respuesta háptica en aquellos juegos que sean com
 
 msgctxt "#30066"
 msgid "Show Game Link Settings"
-msgstr "Mostrar ajustes del cable Game Link"
+msgstr "Mostrar Ajustes del Cable Game Link"
 
 msgctxt "#30067"
 msgid "Enable configuration of networked Game Link (multiplayer) options. NOTE: Quick Menu may need to be toggled for this setting to take effect."
@@ -243,7 +243,7 @@ msgstr "Permite configurar las opciones de la conexión (multijugador) en red po
 
 msgctxt "#30068"
 msgid "Game Link"
-msgstr ""
+msgstr "Game Link"
 
 msgctxt "#30069"
 msgid "Change networked Game Link (multiplayer) settings."
@@ -259,63 +259,63 @@ msgstr "Especifica el puerto que se utilizará para las comunicaciones de red de
 
 msgctxt "#30072"
 msgid "1st digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El primer dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Primer dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30073"
 msgid "2nd digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El segundo dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Segundo dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30074"
 msgid "3rd digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El tercer dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Tercer dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30075"
 msgid "4th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El cuarto dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Cuarto dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30076"
 msgid "5th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El quinto dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Quinto dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30077"
 msgid "6th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El sexto dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Sexto dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30078"
 msgid "7th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El séptimo dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Séptimo dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30079"
 msgid "8th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El octavo dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Octavo dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30080"
 msgid "9th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El noveno dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Noveno dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30081"
 msgid "10th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El décimo dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Décimo dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30082"
 msgid "11th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El undécimo dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Undécimo dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30083"
 msgid "12th digit of remote Game Link network server IP address. Only used when 'Game Link Mode' is set to 'Network Client'."
-msgstr "El duodécimo dígito de la dirección IP del servidor de red del cable Game Link. Solo se utilizará cuando el modo cable Game Link esté configurado como Cliente de red."
+msgstr "Duodécimo dígito de la dirección IP del servidor de red remoto del Game Link. Solo se usa cuando 'Modo de Conexión' está en 'Cliente de Red'."
 
 msgctxt "#30084"
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 msgctxt "#30085"
 msgid "GBA"
-msgstr ""
+msgstr "GBA"
 
 msgctxt "#30086"
 msgid "Link Mode"
-msgstr "Modo de conexión"
+msgstr "Modo de Conexión"
 
 msgctxt "#30087"
 msgid "Port"
@@ -323,51 +323,51 @@ msgstr "Puerto"
 
 msgctxt "#30088"
 msgid "Server Address Pt. 01: x__.___.___.___"
-msgstr "Valor 01 de la dirección del servidor: x__.___.___.___"
+msgstr "Dirección del Servidor, Parte 01: x__.___.___.___"
 
 msgctxt "#30089"
 msgid "Server Address Pt. 02: _x_.___.___.___"
-msgstr "Valor 02 de la dirección del servidor: _x_.___.___.___"
+msgstr "Dirección del Servidor, Parte 02: _x_.___.___.___"
 
 msgctxt "#30090"
 msgid "Server Address Pt. 03: __x.___.___.___"
-msgstr "Valor 03 de la dirección del servidor: __x.___.___.___"
+msgstr "Dirección del Servidor, Parte 03: __x.___.___.___"
 
 msgctxt "#30091"
 msgid "Server Address Pt. 04: ___.x__.___.___"
-msgstr "Valor 04 de la dirección del servidor: ___.x__.___.___"
+msgstr "Dirección del Servidor, Parte 04: ___.x__.___.___"
 
 msgctxt "#30092"
 msgid "Server Address Pt. 05: ___._x_.___.___"
-msgstr "Valor 05 de la dirección del servidor: ___._x_.___.___"
+msgstr "Dirección del Servidor, Parte 05: ___._x_.___.___"
 
 msgctxt "#30093"
 msgid "Server Address Pt. 06: ___.__x.___.___"
-msgstr "Valor 06 de la dirección del servidor: ___.__x.___.___"
+msgstr "Dirección del Servidor, Parte 06: ___.__x.___.___"
 
 msgctxt "#30094"
 msgid "Server Address Pt. 07: ___.___.x__.___"
-msgstr "Valor 07 de la dirección del servidor: ___.___.x__.___"
+msgstr "Dirección del Servidor, Parte 07: ___.___.x__.___"
 
 msgctxt "#30095"
 msgid "Server Address Pt. 08: ___.___._x_.___"
-msgstr "Valor 08 de la dirección del servidor: ___.___._x_.___"
+msgstr "Dirección del Servidor, Parte 08: ___.___._x_.___"
 
 msgctxt "#30096"
 msgid "Server Address Pt. 09: ___.___.__x.___"
-msgstr "Valor 09 de la dirección del servidor: ___.___.__x.___"
+msgstr "Dirección del Servidor, Parte 09: ___.___.__x.___"
 
 msgctxt "#30097"
 msgid "Server Address Pt. 10: ___.___.___.x__"
-msgstr "Valor 10 de la dirección del servidor: ___.___.___.x__"
+msgstr "Dirección del Servidor, Parte 10: ___.___.___.x__"
 
 msgctxt "#30098"
 msgid "Server Address Pt. 11: ___.___.___._x_"
-msgstr "Valor 11 de la dirección del servidor: ___.___.___._x_"
+msgstr "Dirección del Servidor, Parte 11: ___.___.___._x_"
 
 msgctxt "#30099"
 msgid "Server Address Pt. 12: ___.___.___.__x"
-msgstr "Valor 12 de la dirección del servidor: ___.___.___.__x"
+msgstr "Dirección del Servidor, Parte 12: ___.___.___.__x"
 
 #~ msgctxt "#30017"
 #~ msgid "Game Link Mode"
